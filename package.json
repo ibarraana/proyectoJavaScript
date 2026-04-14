@@ -1,0 +1,12 @@
+{
+  "name": "proyectojavascript",
+  "version": "1.0.0",
+  "description": "Desafíos de Programación en JavaScript\r Datos base: Usuarios ficticios\r Vamos a trabajar con la siguiente colección de usuarios ficticios. Estos datos estarán disponibles en un archivo separado para ser importados en otros módulos JavaScript.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
